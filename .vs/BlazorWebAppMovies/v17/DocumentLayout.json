@@ -1,12 +1,156 @@
 {
   "Version": 1,
   "WorkspaceRootPath": "C:\\Innovate\\Source\\BlazorWebAppMovies\\",
-  "Documents": [],
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{20D6CAA7-63F1-4664-A86C-CD9BE1F1379E}|BlazorWebAppMovies.csproj|c:\\innovate\\source\\blazorwebappmovies\\components\\pages\\moviepages\\edit.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{20D6CAA7-63F1-4664-A86C-CD9BE1F1379E}|BlazorWebAppMovies.csproj|solutionrelative:components\\pages\\moviepages\\edit.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20D6CAA7-63F1-4664-A86C-CD9BE1F1379E}|BlazorWebAppMovies.csproj|c:\\innovate\\source\\blazorwebappmovies\\components\\pages\\moviepages\\delete.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{20D6CAA7-63F1-4664-A86C-CD9BE1F1379E}|BlazorWebAppMovies.csproj|solutionrelative:components\\pages\\moviepages\\delete.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20D6CAA7-63F1-4664-A86C-CD9BE1F1379E}|BlazorWebAppMovies.csproj|c:\\innovate\\source\\blazorwebappmovies\\components\\pages\\moviepages\\create.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{20D6CAA7-63F1-4664-A86C-CD9BE1F1379E}|BlazorWebAppMovies.csproj|solutionrelative:components\\pages\\moviepages\\create.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20D6CAA7-63F1-4664-A86C-CD9BE1F1379E}|BlazorWebAppMovies.csproj|c:\\innovate\\source\\blazorwebappmovies\\components\\pages\\moviepages\\index.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{20D6CAA7-63F1-4664-A86C-CD9BE1F1379E}|BlazorWebAppMovies.csproj|solutionrelative:components\\pages\\moviepages\\index.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20D6CAA7-63F1-4664-A86C-CD9BE1F1379E}|BlazorWebAppMovies.csproj|c:\\innovate\\source\\blazorwebappmovies\\components\\pages\\moviepages\\details.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{20D6CAA7-63F1-4664-A86C-CD9BE1F1379E}|BlazorWebAppMovies.csproj|solutionrelative:components\\pages\\moviepages\\details.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20D6CAA7-63F1-4664-A86C-CD9BE1F1379E}|BlazorWebAppMovies.csproj|c:\\innovate\\source\\blazorwebappmovies\\components\\layout\\mainlayout.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{20D6CAA7-63F1-4664-A86C-CD9BE1F1379E}|BlazorWebAppMovies.csproj|solutionrelative:components\\layout\\mainlayout.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20D6CAA7-63F1-4664-A86C-CD9BE1F1379E}|BlazorWebAppMovies.csproj|c:\\innovate\\source\\blazorwebappmovies\\components\\layout\\navmenu.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{20D6CAA7-63F1-4664-A86C-CD9BE1F1379E}|BlazorWebAppMovies.csproj|solutionrelative:components\\layout\\navmenu.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20D6CAA7-63F1-4664-A86C-CD9BE1F1379E}|BlazorWebAppMovies.csproj|c:\\innovate\\source\\blazorwebappmovies\\components\\pages\\home.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{20D6CAA7-63F1-4664-A86C-CD9BE1F1379E}|BlazorWebAppMovies.csproj|solutionrelative:components\\pages\\home.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
   "DocumentGroupContainers": [
     {
       "Orientation": 0,
       "VerticalTabListWidth": 256,
-      "DocumentGroups": []
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Edit.razor",
+              "DocumentMoniker": "C:\\Innovate\\Source\\BlazorWebAppMovies\\Components\\Pages\\MoviePages\\Edit.razor",
+              "RelativeDocumentMoniker": "Components\\Pages\\MoviePages\\Edit.razor",
+              "ToolTip": "C:\\Innovate\\Source\\BlazorWebAppMovies\\Components\\Pages\\MoviePages\\Edit.razor",
+              "RelativeToolTip": "Components\\Pages\\MoviePages\\Edit.razor",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAABoAAABbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-08T17:51:23.27Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Delete.razor",
+              "DocumentMoniker": "C:\\Innovate\\Source\\BlazorWebAppMovies\\Components\\Pages\\MoviePages\\Delete.razor",
+              "RelativeDocumentMoniker": "Components\\Pages\\MoviePages\\Delete.razor",
+              "ToolTip": "C:\\Innovate\\Source\\BlazorWebAppMovies\\Components\\Pages\\MoviePages\\Delete.razor",
+              "RelativeToolTip": "Components\\Pages\\MoviePages\\Delete.razor",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAABgAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-08T17:23:54.754Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Create.razor",
+              "DocumentMoniker": "C:\\Innovate\\Source\\BlazorWebAppMovies\\Components\\Pages\\MoviePages\\Create.razor",
+              "RelativeDocumentMoniker": "Components\\Pages\\MoviePages\\Create.razor",
+              "ToolTip": "C:\\Innovate\\Source\\BlazorWebAppMovies\\Components\\Pages\\MoviePages\\Create.razor",
+              "RelativeToolTip": "Components\\Pages\\MoviePages\\Create.razor",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAQwBcAAABEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-08T17:42:38.416Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Details.razor",
+              "DocumentMoniker": "C:\\Innovate\\Source\\BlazorWebAppMovies\\Components\\Pages\\MoviePages\\Details.razor",
+              "RelativeDocumentMoniker": "Components\\Pages\\MoviePages\\Details.razor",
+              "ToolTip": "C:\\Innovate\\Source\\BlazorWebAppMovies\\Components\\Pages\\MoviePages\\Details.razor",
+              "RelativeToolTip": "Components\\Pages\\MoviePages\\Details.razor",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAowCAAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-08T17:23:52.512Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Index.razor",
+              "DocumentMoniker": "C:\\Innovate\\Source\\BlazorWebAppMovies\\Components\\Pages\\MoviePages\\Index.razor",
+              "RelativeDocumentMoniker": "Components\\Pages\\MoviePages\\Index.razor",
+              "ToolTip": "C:\\Innovate\\Source\\BlazorWebAppMovies\\Components\\Pages\\MoviePages\\Index.razor",
+              "RelativeToolTip": "Components\\Pages\\MoviePages\\Index.razor",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-08T16:08:51.635Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "MainLayout.razor",
+              "DocumentMoniker": "C:\\Innovate\\Source\\BlazorWebAppMovies\\Components\\Layout\\MainLayout.razor",
+              "RelativeDocumentMoniker": "Components\\Layout\\MainLayout.razor",
+              "ToolTip": "C:\\Innovate\\Source\\BlazorWebAppMovies\\Components\\Layout\\MainLayout.razor",
+              "RelativeToolTip": "Components\\Layout\\MainLayout.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-08T16:07:42.642Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "NavMenu.razor",
+              "DocumentMoniker": "C:\\Innovate\\Source\\BlazorWebAppMovies\\Components\\Layout\\NavMenu.razor",
+              "RelativeDocumentMoniker": "Components\\Layout\\NavMenu.razor",
+              "ToolTip": "C:\\Innovate\\Source\\BlazorWebAppMovies\\Components\\Layout\\NavMenu.razor",
+              "RelativeToolTip": "Components\\Layout\\NavMenu.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-08T16:00:52.218Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Home.razor",
+              "DocumentMoniker": "C:\\Innovate\\Source\\BlazorWebAppMovies\\Components\\Pages\\Home.razor",
+              "RelativeDocumentMoniker": "Components\\Pages\\Home.razor",
+              "ToolTip": "C:\\Innovate\\Source\\BlazorWebAppMovies\\Components\\Pages\\Home.razor",
+              "RelativeToolTip": "Components\\Pages\\Home.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-08T15:59:04.073Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
     }
   ]
 }
